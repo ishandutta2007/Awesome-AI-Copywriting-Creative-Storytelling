@@ -63,6 +63,7 @@ The table below catalogs premier commercial SaaS solutions for brand copywriting
 | 10 | **[Hypotenuse AI](https://hypotenuse.ai)** | **~$8M–$12M Scale** (~$3M ARR; Y Combinator) | **$19/month** (Individual tier; ~50,000 words/mo) | **7-day free trial** with capped credits to generate product descriptions and blog articles | High-volume e-commerce catalog enrichment, batch SKU copywriting, Shopify/PIM integrations, and SEO content. |
 | 11 | **[NovelAI](https://novelai.net)** | **~$5M–$10M Scale** (Profitable bootstrapped SaaS) | **$10/month** (Tablet tier; 1,000 Anlas + 1024 token memory) | **Free trial** with **50 free text generations** and 2,048 memory tokens (no card required) | Privacy-first creative fiction, custom storyteller models (Kayra, Clio), Lorebooks, and AI visual illustration. |
 | 12 | **[ContentBot](https://contentbot.ai)** | **~$3M–$6M Scale** (Indie bootstrapped micro-SaaS) | **$19/month** (Prepaid / Starter tier; 50,000 words/mo) | **Limited free trial** with 5,000 one-time words upon registration | Drag-and-drop automated content flows, automated blogging triggers, and multi-step marketing triggers. |
+| 13 | **[MartLLM](https://martllm.com)** | **Bootstrapped** (independent, no outside funding) | **~$0.01/image, ~$0.05/5s clip** (quoted before each call) | **No free tier** | Generates the product shots and short clips that ad copy runs on, from one listing image or a prompt; API and MCP tools. |
 
 ---
 
